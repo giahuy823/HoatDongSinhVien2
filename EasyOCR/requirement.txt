@@ -1,0 +1,7 @@
+flask
+easyocr
+opencv-python
+torch
+openai
+python-dotenv
+google-genai
